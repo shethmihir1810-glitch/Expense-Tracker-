@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+body { font-family: Manrope, sans-serif; background: #f3faf5; color: #173524; }
+.card { background: white; border: 1px solid #d8eadd; border-radius: 1rem; padding: 1.25rem; }
+.input { width: 100%; background: white; border: 1px solid #c5dccc; border-radius: .6rem; padding: .55rem .75rem; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .4rem; background: #18794e; color: white; border-radius: .6rem; padding: .55rem 1rem; font-weight: 600; }
+.btn:disabled { opacity: .6; }
